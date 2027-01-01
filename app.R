@@ -562,7 +562,7 @@ server <- function(input, output, session) {
 
 	observeEvent(input$team_button_set, {
 		updateNumericInput(session, "num_versions", value = 1)
-		updateNumericInput(session, "num_letter_versions", value = 10)
+		updateNumericInput(session, "num_letter_versions", value = 8)
 		updateRadioButtons(session, "shuffle_questions", selected = "Yes")
 		updateRadioButtons(session, "shuffle_sections", selected = "No")
 		updateSelectInput(session, "template_selection", selected = "Team Quiz")
