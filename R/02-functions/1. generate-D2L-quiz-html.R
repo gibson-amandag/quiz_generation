@@ -76,8 +76,8 @@ generate_questions_html <- function(sections, dispFormat = "list", showAnswers =
         questions_html,
         "<table class='question-table' style='width: 7in; border-collapse: collapse;'>",
         "<tr>",
-        "<td style='width: 0.7in;'>Answer</th>",
-        "<td>Question</th></tr>"
+        "<th style='width: 0.7in;'>Answer</th>",
+        "<th>Question</th></tr>"
       )
       content_open <- TRUE
     }
